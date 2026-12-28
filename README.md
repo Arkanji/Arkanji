@@ -7,7 +7,6 @@
 <a href="https://arkanji.com"><img src="assets/links/site.svg" height="42" alt="arkanji.com"></a>
 <a href="https://x.com/WaleedArkanji"><img src="assets/links/x.svg" height="42" alt="X: @WaleedArkanji"></a>
 <a href="https://linkedin.com/in/arkanji"><img src="assets/links/linkedin.svg" height="42" alt="LinkedIn: in/arkanji"></a>
-<a href="https://arkanji.gumroad.com"><img src="assets/links/tools.svg" height="42" alt="Tools on Gumroad"></a>
 
 </div>
 

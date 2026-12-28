@@ -161,7 +161,6 @@ def pills():
         ("linkedin", "in/arkanji", lambda x: (
             f'<rect x="{x}" y="25" width="26" height="26" rx="6" fill="{ACCENT}"/>'
             + T(SANS_M(), "in", x + 13, 45, 19, "middle", PAPER))),
-        ("tools", "Tools", lambda x: icon("gumroad", x + 1, 26, 24, ACCENT)),
     ]
     for key, text, mark in items:
         tw = SANS_M().width(text, 24)
